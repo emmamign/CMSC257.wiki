@@ -118,6 +118,7 @@ Experiments were conducted on a MacBook Pro M1 (16GB RAM) using Jupyter Notebook
 
 **Results**
 Firstly, for the quantitative comparison of word-level semantic analysis vs. sentence-level.
+
 <img width="584" alt="Screenshot 2025-02-25 at 12 35 14 AM" src="https://github.com/user-attachments/assets/80377462-b923-4180-aa64-1bcb50383be4" />
 <img width="594" alt="Screenshot 2025-02-25 at 12 33 06 AM" src="https://github.com/user-attachments/assets/6a43fe52-6087-4dd2-b9f0-7fe3175d665a" />
 
